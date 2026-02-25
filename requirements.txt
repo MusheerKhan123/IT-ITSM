@@ -1,3 +1,0 @@
-streamlit
-pandas
-psutil   (only for project 1)
